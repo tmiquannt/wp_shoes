@@ -1,0 +1,9 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Harden consent, tracking và dữ liệu personalization",
+  "dependsOn": [
+    "01-baseline-h-thng-v-hp-ng-production",
+    "02-hon-thin-d-liu-v-cu-hnh-woocommerce"
+  ]
+}

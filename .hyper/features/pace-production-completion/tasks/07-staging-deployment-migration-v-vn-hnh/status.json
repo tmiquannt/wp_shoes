@@ -1,0 +1,13 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Staging, deployment, migration và vận hành",
+  "dependsOn": [
+    "01-baseline-h-thng-v-hp-ng-production",
+    "02-hon-thin-d-liu-v-cu-hnh-woocommerce",
+    "03-harden-consent-tracking-v-d-liu-personalization",
+    "04-hon-thin-admin-controls-v-observability",
+    "05-bo-mt-hiu-nng-seo-v-kh-nng-phc-hi",
+    "06-automated-qa-v-accessibility-regression-suite"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Kiểm thử luồng đặt hàng và SePay webhook",
+  "dependsOn": [
+    "02-ci-t-v-cu-hnh-sepay-test-mode"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T10:27:21.458Z",
+  "idempotencyKey": "hyper-pace-core-ecommerce-sepay-03-kim-th-lung-t-hng-v-sepay-webhook-1",
+  "summary": "Đã thêm commerce smoke script cho shop/cart/checkout/my-account và tài liệu test SePay happy path, sai amount/prefix, outgoing, unauthorized, duplicate webhook, retry và account/admin verification. Local endpoint smoke đạt; SePay transaction simulation được skip có chủ đích vì sandbox merchant chưa cấu hình.",
+  "completedAt": "2026-08-20T10:28:26.526Z"
+}

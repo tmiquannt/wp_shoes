@@ -1,0 +1,11 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Automated QA và accessibility regression suite",
+  "dependsOn": [
+    "02-hon-thin-d-liu-v-cu-hnh-woocommerce",
+    "03-harden-consent-tracking-v-d-liu-personalization",
+    "04-hon-thin-admin-controls-v-observability",
+    "05-bo-mt-hiu-nng-seo-v-kh-nng-phc-hi"
+  ]
+}

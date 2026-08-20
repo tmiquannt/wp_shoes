@@ -64,6 +64,10 @@ docker compose down -v
 
 > Cảnh báo: `docker compose down -v` xóa vĩnh viễn dữ liệu trong các Docker volume.
 
+### Thanh toán SePay sandbox
+
+Luồng checkout dùng WooCommerce native. Để thử chuyển khoản QR, cài plugin **SePay Gateway** chính thức, bật Test Mode và cấu hình theo [`docs/production/sepay-sandbox-setup.md`](docs/production/sepay-sandbox-setup.md). Không đặt API key hoặc webhook secret vào `.env.example`; chỉ dùng secret manager của WordPress/staging.
+
 ## Chạy bằng WordPress local có sẵn
 
 Nếu không dùng Docker, copy hai thư mục sau vào `wp-content` của WordPress local (ví dụ XAMPP):

@@ -1,0 +1,13 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Hoàn thiện dữ liệu và cấu hình WooCommerce",
+  "dependsOn": [
+    "01-baseline-h-thng-v-hp-ng-production"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T10:17:11.290Z",
+  "idempotencyKey": "hyper-pace-production-completion-02-hon-thin-d-liu-v-cu-hnh-woocommerce-1",
+  "summary": "Đã bổ sung tài liệu cấu hình/import WooCommerce và validator không mutate runtime, kiểm tra env, theme presence và các endpoint shop/cart/checkout/account khi có BASE_URL. Đã chạy php -l, validator với local runtime và git diff --check thành công.",
+  "completedAt": "2026-08-20T10:18:13.998Z"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Chuẩn hóa core WooCommerce account/cart/checkout",
+  "dependsOn": [],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T10:24:13.013Z",
+  "idempotencyKey": "hyper-pace-core-ecommerce-sepay-01-chun-ha-core-woocommerce-accountcartcheckout-1",
+  "summary": "Đã chuẩn hóa và ghi tài liệu native WooCommerce account/cart/checkout contract, thêm validator kiểm tra theme support, cart nonce/actions và endpoint shop/cart/checkout/account. Đã chạy PHP lint cho validator và custom templates, validator với local runtime, cùng git diff --check; tất cả đạt.",
+  "completedAt": "2026-08-20T10:25:11.485Z"
+}

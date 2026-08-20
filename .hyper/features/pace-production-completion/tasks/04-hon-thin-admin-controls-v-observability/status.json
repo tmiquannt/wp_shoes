@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Hoàn thiện admin controls và observability",
+  "dependsOn": [
+    "03-harden-consent-tracking-v-d-liu-personalization"
+  ]
+}

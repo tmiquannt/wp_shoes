@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Go-live gate và sign-off",
+  "dependsOn": [
+    "07-staging-deployment-migration-v-vn-hnh"
+  ]
+}

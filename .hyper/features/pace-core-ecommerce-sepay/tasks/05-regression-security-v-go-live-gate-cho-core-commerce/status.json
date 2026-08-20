@@ -1,0 +1,16 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Regression, security và go-live gate cho core commerce",
+  "dependsOn": [
+    "01-chun-ha-core-woocommerce-accountcartcheckout",
+    "02-ci-t-v-cu-hnh-sepay-test-mode",
+    "03-kim-th-lung-t-hng-v-sepay-webhook",
+    "04-hon-thin-order-lifecycle-email-v-vn-hnh-ti-thiu"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T10:29:55.005Z",
+  "idempotencyKey": "hyper-pace-core-ecommerce-sepay-05-regression-security-v-go-live-gate-cho-core-commerce-1",
+  "summary": "Đã thêm core commerce contract test, payment security smoke và go-live gate; acceptance matrix có thêm SePay sandbox evidence. PHP lint, payment-security.sh với local endpoint smoke và git diff --check đạt. Actual SePay transaction evidence vẫn BLOCKED cho tới khi merchant Test Mode/plugin được cấu hình trong WordPress Admin.",
+  "completedAt": "2026-08-20T10:31:28.334Z"
+}

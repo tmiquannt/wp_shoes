@@ -1,0 +1,13 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Hoàn thiện order lifecycle, email và vận hành tối thiểu",
+  "dependsOn": [
+    "03-kim-th-lung-t-hng-v-sepay-webhook"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T10:28:39.674Z",
+  "idempotencyKey": "hyper-pace-core-ecommerce-sepay-04-hon-thin-order-lifecycle-email-v-vn-hnh-ti-thiu-1",
+  "summary": "Đã bổ sung order lifecycle, quy trình admin đối soát SePay, xử lý retry/refund/stock và email/status matrix; thêm validator kiểm tra tài liệu và toàn bộ status cốt lõi. PHP lint, validator và git diff --check đều đạt.",
+  "completedAt": "2026-08-20T10:29:44.913Z"
+}
