@@ -1,0 +1,14 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Validate responsive/accessibility quality with Impeccable",
+  "dependsOn": [
+    "02-redesign-homepage-discovery-and-personalization-surfaces",
+    "03-add-woocommerce-catalog-search-product-detail-and-cart-ux"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T09:59:45.256Z",
+  "idempotencyKey": "hyper-pace-storefront-redesign-04-validate-responsiveaccessibility-quality-with-impeccable-1",
+  "summary": "Đã chạy vòng kiểm tra cuối: toàn bộ PHP theme/template lint không lỗi, Impeccable detector trả mảng rỗng, Docker DB healthy/WordPress running, các route `/`, `/shop/`, `/cart/`, `/my-account/` trả 200 và `/wp-admin/` redirect 302 chuẩn. Bổ sung `index.php` fallback để theme có thể activate và helper URL để không fatal khi WooCommerce chưa cài. Worker agent không khả dụng nên đã thực hiện trực tiếp.",
+  "completedAt": "2026-08-20T10:02:25.834Z"
+}

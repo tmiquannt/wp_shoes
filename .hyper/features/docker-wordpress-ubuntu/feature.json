@@ -1,0 +1,9 @@
+{
+  "name": "docker-wordpress-ubuntu",
+  "status": "completed",
+  "ticket": "Thêm Docker Compose để chạy Pace Shoes trên Ubuntu",
+  "createdAt": "2026-08-20T09:35:27.188Z",
+  "sessionId": "ses_fe17b4874ffeueSkVIOj5kN3at",
+  "approvedAt": "2026-08-20T09:37:46.650Z",
+  "completedAt": "2026-08-20T09:40:08.699Z"
+}

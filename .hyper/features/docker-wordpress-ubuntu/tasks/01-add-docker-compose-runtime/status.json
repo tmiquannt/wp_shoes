@@ -1,0 +1,11 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Add Docker Compose runtime",
+  "dependsOn": [],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T09:38:02.254Z",
+  "idempotencyKey": "hyper-docker-wordpress-ubuntu-01-add-docker-compose-runtime-1",
+  "summary": "Đã thêm docker-compose.yml với WordPress + MySQL, healthcheck, named volumes và bind mount wp-content; thêm .env.example và ignore .env. Đã chạy docker compose --env-file .env.example config thành công. Chưa chạy docker compose up -d vì cần tải image và môi trường Docker thực tế.",
+  "completedAt": "2026-08-20T09:38:51.111Z"
+}

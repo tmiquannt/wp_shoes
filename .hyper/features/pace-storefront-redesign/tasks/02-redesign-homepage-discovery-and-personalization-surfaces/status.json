@@ -1,0 +1,13 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Redesign homepage discovery and personalization surfaces",
+  "dependsOn": [
+    "01-establish-pace-design-system-and-responsive-shell"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T09:56:08.514Z",
+  "idempotencyKey": "hyper-pace-storefront-redesign-02-redesign-homepage-discovery-and-personalization-surfaces-1",
+  "summary": "Đã nâng cấp homepage với hero/CTA rõ hơn, discovery theo hoạt động có query context, featured product section an toàn khi chưa có sản phẩm, recommendation rail, trust/support strip và anchor guidance. PHP lint, homepage HTTP 200 và Impeccable detector đều đạt. Worker agent không khả dụng nên đã thực hiện trực tiếp.",
+  "completedAt": "2026-08-20T09:57:21.227Z"
+}

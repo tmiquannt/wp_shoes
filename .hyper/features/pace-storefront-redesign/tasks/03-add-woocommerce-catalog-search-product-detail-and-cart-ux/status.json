@@ -1,0 +1,13 @@
+{
+  "status": "done",
+  "origin": "plan",
+  "planTitle": "Add WooCommerce catalog, search, product detail and cart UX",
+  "dependsOn": [
+    "01-establish-pace-design-system-and-responsive-shell"
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-08-20T09:57:31.505Z",
+  "idempotencyKey": "hyper-pace-storefront-redesign-03-add-woocommerce-catalog-search-product-detail-and-cart-ux-1",
+  "summary": "Đã thêm WooCommerce archive/product card/single product/cart templates, giữ native hooks, nonce, cart URLs/actions và recommendation hook; bổ sung catalog/search/sort, fit/assurance, cart summary styling. Tất cả PHP lint không lỗi; `/shop/` và `/cart/` trả HTTP 200. Worker agent không khả dụng nên đã thực hiện trực tiếp.",
+  "completedAt": "2026-08-20T09:59:33.190Z"
+}

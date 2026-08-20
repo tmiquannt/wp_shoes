@@ -1,0 +1,1 @@
+User chose sequential execution for homepage then WooCommerce templates to reduce CSS/template conflicts. Worker delegation is unavailable in this environment; orchestrator is applying changes directly.
